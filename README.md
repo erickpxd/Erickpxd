@@ -106,9 +106,16 @@ Location:   Recife, Pernambuco, Brazil
 
 <h2 align="center">Experiência Profissional</h2>
 
+<img align="left" height="64px" width="64px" alt="PERPART" src="https://imgs.search.brave.com/WVURnqxLUKMO43Z34eIAGUl9SDi6K7-5nRWdSyRzomU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cGVycGFydC5wZS5n/b3YuYnIvd3AtY29u/dGVudC91cGxvYWRz/LzIwMjAvMTEvUEVS/UEFSVC0zNTAuanBn"/>
+
+**Desenvolvedor de Software (08/2026 - Atual)** \
+**PERPART — Pernambuco Participações e Investimentos S/A** • Full Stack \
+`TypeScript`, `React`, `Node.js`, `APIs REST`, `Microserviços`, `Docker`, `DevOps`, `Arquitetura de Software`. \
+<br clear="left"/>
+
 [<img align="left" height="64px" width="64px" alt="Aponti" src="assets/aponti.png"/>](https://www.linkedin.com/company/apontipe/)
 
-**Residente Tecnológico Frontend (03/2026 - Atual)** \
+**Residente Tecnológico Frontend (03/2026 - 07/2026)** \
 [**Aponti**](https://www.linkedin.com/company/apontipe/) • Frontend \
 `React`, `Angular`, `APIs REST`, `Arquitetura`, `DevOps`, `Metodologias Ágeis`. \
 <br clear="left"/>
